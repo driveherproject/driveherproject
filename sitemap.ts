@@ -1,0 +1,1 @@
+import type { MetadataRoute } from "next"; const paths=["","about","programs","spotlight","events","resources","get-involved","contact","privacy","terms"]; export default function sitemap():MetadataRoute.Sitemap{return paths.map(p=>({url:`https://driveher.org/${p}`,lastModified:new Date()}))}
